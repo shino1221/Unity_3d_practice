@@ -116,3 +116,7 @@ Input System 1.20.0 등 공통 호환 패키지는 유지했습니다. 6000.6 �
 - 세 씬의 위치·회전·크기와 UI 배치를 비교했고, 실행 스크립트는 통합본과 동일합니다. 엔진 차이에 따른 모든 화면 효과의 픽셀 단위 동일성이나 성능은 비교하지 않았습니다.
 
 확인한 공식 문서: [Layer-based collision detection](https://docs.unity3d.com/6000.3/Documentation/Manual/LayerBasedCollision.html), [Physics settings](https://docs.unity3d.com/6000.3/Documentation/Manual/class-PhysicsManager.html). 레이어 충돌 행렬의 의미를 확인했고, 실제 저장 형식과 수정 결과는 두 프로젝트 파일 및 PlayMode 결과로 검증했습니다.
+
+## 낙석 연결
+
+`Assets/MinePrototype/Runtime/RockfallHazard.cs`를 메인 씬에 세 곳 배치했습니다. 낙석은 기존 `BreakableRock` 프리팹 메시와 재질을 바탕으로 만든 낙석 전용 뾰족 메시를 사용합니다. 넓은 면이 위, 뾰족한 끝이 아래를 향하며 크기는 바위 프리팹의 0.48배입니다. 볼록 메시 충돌체도 같은 모양입니다. 곡괭이 파괴 동작은 낙석에 추가하지 않았습니다. 플레이어가 낙석 아래 3.5m 안으로 오면 바닥의 노란 표시가 0.8초간 켜지고, 이어서 바위가 초당 7m 속도로 떨어집니다. 맞으면 최대 스태미나가 `PlayerStamina.RockfallDamage`(20)만큼 감소하고, `DamageFeedback`이 0.42초 충격음을 재생하며 붉은 화면 가장자리 효과를 0.9초 동안 보여 줍니다. 각 바위는 한 번 발동한 뒤 사라지며, 피하면 피해를 받지 않습니다. 씬의 `Rockfall Encounters` 아래 `Falling Rock 1~3` 및 `Impact Warning 1~3` 오브젝트에서 위치와 Inspector 설정을 조절할 수 있습니다.

@@ -1,5 +1,12 @@
 {
   "dependencies": {
+    "com.andreleandrodev.miprefabspainter": {
+      "version": "https://github.com/innocentmiau/MiPrefabsPainter.git",
+      "depth": 0,
+      "source": "git",
+      "dependencies": {},
+      "hash": "667d913a7710f4a5efec753084021f501a0ae4ad"
+    },
     "com.unity.2d.sprite": {
       "version": "1.0.0",
       "depth": 1,

@@ -1,0 +1,104 @@
+{
+  "objects": 1,
+  "vertices": 1248,
+  "polygons": 1274,
+  "triangles": 2444,
+  "non_manifold_edges": 0,
+  "degenerate_faces": 22,
+  "invalid_normals": 0,
+  "materials": {
+    "Kit_Teal": {
+      "base_color_linear": [
+        0.04666508734226227,
+        0.177888423204422,
+        0.15592646598815918,
+        1.0
+      ],
+      "roughness": 0.5799999833106995,
+      "metallic": 0.0
+    },
+    "Kit_Cream": {
+      "base_color_linear": [
+        0.8069522380828857,
+        0.7379103899002075,
+        0.5647115111351013,
+        1.0
+      ],
+      "roughness": 0.7599999904632568,
+      "metallic": 0.0
+    },
+    "Kit_Seam": {
+      "base_color_linear": [
+        0.01850022003054619,
+        0.08650045841932297,
+        0.07818742096424103,
+        1.0
+      ],
+      "roughness": 0.6200000047683716,
+      "metallic": 0.0
+    },
+    "Latch_Metal": {
+      "base_color_linear": [
+        0.34670406579971313,
+        0.41788506507873535,
+        0.4019777774810791,
+        1.0
+      ],
+      "roughness": 0.36000001430511475,
+      "metallic": 0.550000011920929
+    },
+    "Kit_WhiteMark": {
+      "base_color_linear": [
+        1.0,
+        0.9473065137863159,
+        0.8069522380828857,
+        1.0
+      ],
+      "roughness": 0.6800000071525574,
+      "metallic": 0.0
+    }
+  },
+  "uv_layers": {
+    "FirstAidKit": 1
+  },
+  "image_textures": [],
+  "bounds_m": [
+    [
+      -0.14000000059604645,
+      -0.10874998569488525,
+      -1.4785052293575518e-08
+    ],
+    [
+      0.14000000059604645,
+      0.10875002294778824,
+      0.27699998021125793
+    ]
+  ],
+  "dimensions_m": [
+    0.2800000011920929,
+    0.2175000011920929,
+    0.27699998021125793
+  ],
+  "material_count": 5,
+  "texture_count": 0,
+  "item_id": "19",
+  "key": "FirstAidKit",
+  "name": "구급상자",
+  "group": "existing",
+  "state": "static",
+  "reused": true,
+  "source_fbx": "D:\\죽어라 교수야\\에셋 렌더링\\MedicalItems\\exports\\FirstAidKit.fbx",
+  "reference": null,
+  "blend": "D:\\죽어라 교수야\\에셋 렌더링\\ItemAssets\\v01\\items\\FirstAidKit\\FirstAidKit.blend",
+  "fbx": "D:\\죽어라 교수야\\에셋 렌더링\\ItemAssets\\v01\\items\\FirstAidKit\\FirstAidKit.fbx",
+  "preview": "D:\\죽어라 교수야\\에셋 렌더링\\ItemAssets\\v01\\items\\FirstAidKit\\Preview.png",
+  "pivot": "preserved original FBX pivot",
+  "source_fbx_sha256": "e842c701305b1cf5624af847bd168576bf18256ef8aa323fe70021ed2055986f",
+  "build_source_hashes": {
+    "D:\\죽어라 교수야\\에셋 렌더링\\ItemAssets\\v01\\scripts\\build_items.py": "bf994f020a9bb6dab75bcb18b217f8d8dee90e6e06dae75cd42219dc3e59800d",
+    "D:\\죽어라 교수야\\에셋 렌더링\\ItemAssets\\v01\\scripts\\item_common.py": "629ebdc9adf50b28cd189211a9fe6f87a6dbc536162d6445e7aa88824d74240f",
+    "D:\\죽어라 교수야\\에셋 렌더링\\ItemAssets\\v01\\scripts\\item_foods.py": "bb03fcdae40e4903baf1c9278785c19184b078499ae8f767240fda0cfe7f5acd",
+    "D:\\죽어라 교수야\\에셋 렌더링\\ItemAssets\\v01\\scripts\\item_materials.py": "3403f615ef0760cc9883456e485cb3e9204befab250c4870d5e00e61937c993f",
+    "D:\\죽어라 교수야\\에셋 렌더링\\ItemAssets\\v01\\scripts\\item_tools.py": "d3921d2aeb4e55d4f11ba0deaa35853c53210b8d0f6911946fd3a78a1e5c3194"
+  }
+}

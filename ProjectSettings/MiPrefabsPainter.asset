@@ -1,0 +1,80 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &1
+MonoBehaviour:
+  m_ObjectHideFlags: 53
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bf751c0e60f36a563d1f74fff9f58588, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Andreleandrodev.MiPrefabsPainter.Editor::MiPrefabsPainter.Configuration.PrefabPainterSettings
+  palettes:
+  - name: Palette
+    entries:
+    - prefab: {fileID: 7941307077072541102, guid: 144c51db5755e094cb46eca663502ca4, type: 3}
+      weight: 1
+      selected: 0
+    - prefab: {fileID: 5231905505518687407, guid: d929185669662444f87c8956fc88789e, type: 3}
+      weight: 1
+      selected: 0
+    - prefab: {fileID: 6573203205361817066, guid: c787a5fec4221284da76d34987653d46, type: 3}
+      weight: 1
+      selected: 1
+    placement:
+      enabled: 1
+      foliageDensity: 2
+      yawMode: 0
+      yawOffset: 0
+      randomizeScale: 1
+      uniformScale: 1
+      minScale: {x: 2, y: 2, z: 2}
+      maxScale: {x: 3, y: 3, z: 3}
+  activePaletteIndex: 0
+  layerMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  minDistance: 0
+  minSlope: 0
+  maxSlope: 180
+  useMeshFallback: 1
+  alignToNormal: 1
+  normalBlend: 1
+  surfaceOffset: 0
+  yawMode: 1
+  yawOffset: 0
+  maxTilt: 0
+  sitOnSurface: 1
+  randomizeScale: 0
+  uniformScale: 1
+  minScale: {x: 1, y: 1, z: 1}
+  maxScale: {x: 1, y: 1, z: 1}
+  showGhost: 1
+  maxGhosts: 160
+  ghostDetail: 0
+  realisticArea: 0
+  spawnOnlyInMeshes: 1
+  forceFullDensity: 0
+  notificationSeconds: 3
+  brushRadius: 1
+  brushDensity: 1
+  pickOrder: 1
+  foliageFill: 0
+  foliageDensity: 2
+  foliageEraseDensity: 0
+  foliageAutoSpacing: 1
+  foliageJitter: 0.75
+  gridAlignment: 0
+  foliageLatticeErase: 0
+  scopeRoot:
+    globalObjectId: 
+  maxInstancesPerStroke: 500
+  continuousStroke: 0
+  strokeSpacing: 1
+  eraseOnlyPalettePrefabs: 1
+  useStrokeSeed: 0
+  strokeSeed: 20260728
+  userPresets: []

@@ -86,7 +86,7 @@ public class RandomAmbientSound : MonoBehaviour
     }
 
 
-    private void Start()
+    private void OnEnable()
     {
         // 등록된 음원이 없으면 실행하지 않음
         if (audioClips == null || audioClips.Length == 0)
@@ -103,6 +103,8 @@ public class RandomAmbientSound : MonoBehaviour
     // =========================================
     // 환경음 랜덤 재생
     // =========================================
+
+    private void OnDisable() => StopAllCoroutines();
 
     private IEnumerator PlayAmbientSounds()
     {

@@ -32,7 +32,7 @@ public class BaseRepair : MonoBehaviour
 
     private void Start()
     {
-        if (playerView == null)
+        if (playerView == null || !playerView.gameObject.activeInHierarchy)
         {
             Camera mainCamera = Camera.main;
 

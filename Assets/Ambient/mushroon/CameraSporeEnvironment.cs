@@ -40,8 +40,8 @@ public class CameraSporeEnvironment : MonoBehaviour
 
     private void Start()
     {
-        if (targetCamera == null)
-            targetCamera = GetComponent<Camera>();
+        if (targetCamera == null || !targetCamera.isActiveAndEnabled)
+            targetCamera = Camera.main;
 
         if (targetCamera == null)
         {
@@ -57,6 +57,11 @@ public class CameraSporeEnvironment : MonoBehaviour
 
         CreateSporeSystem();
         UpdateSpores();
+    }
+
+    private void OnEnable()
+    {
+        if (sporeSystem != null) sporeSystem.Play();
     }
 
     private void CreateSporeSystem()

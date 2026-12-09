@@ -34,10 +34,12 @@ public class PipeSignalSound : MonoBehaviour
         audioSource.playOnAwake = false;
     }
 
-    private void Start()
+    private void OnEnable()
     {
         InvokeRepeating(nameof(PlaySound), 0f, Random.Range(minInterval, maxInterval));
     }
+
+    private void OnDisable() => CancelInvoke();
 
     private void PlaySound()
     {

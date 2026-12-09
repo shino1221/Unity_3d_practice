@@ -118,6 +118,13 @@ Input System 1.20.0 등 공통 호환 패키지는 유지했습니다. 6000.6 �
 확인한 공식 문서: [Layer-based collision detection](https://docs.unity3d.com/6000.3/Documentation/Manual/LayerBasedCollision.html), [Physics settings](https://docs.unity3d.com/6000.3/Documentation/Manual/class-PhysicsManager.html). 레이어 충돌 행렬의 의미를 확인했고, 실제 저장 형식과 수정 결과는 두 프로젝트 파일 및 PlayMode 결과로 검증했습니다.
 
 
+## 생존자 구출
+
+- `map-1` 1명, `map-2` 2명, `map-3` 2명에 `Survivor`를 연결했습니다. 몸 중심 2.5m 이내이며 벽에 가리지 않으면 `E를 2초간 눌러 구출` 안내가 표시됩니다.
+- E를 연속 2초 유지하면 기존 암전 패널을 재사용해 잠시 어두워지고 생존자와 소지 도구가 사라집니다. 키 해제·거리 이탈·메뉴/인벤토리 전환 시 유지 시간이 초기화됩니다.
+- `RescueController`는 첫 구출부터 상단에 `구출한 생존자 1/5`를 표시합니다. 같은 플레이어와 HUD가 게이트를 이동하므로 인원과 구출된 생존자의 상태가 유지됩니다. 새 게임을 시작하면 초기화됩니다.
+- 안내·인원 패널은 `MapGameplay.prefab/HUD`에서 편집합니다. `Player/RescueController`의 유지 시간·암전 시간, 각 생존자의 SphereCollider 반경을 인스펙터에서 변경할 수 있습니다.
+
 ## 낙석 브랜치 통합
 
 `codex/rockfall-feature`의 `5f1a72a`에서 낙석 코드·뾰족 메시·배치 도구를 가져왔습니다.

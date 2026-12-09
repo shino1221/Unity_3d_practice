@@ -1,5 +1,10 @@
 {
-    "name": "MinePrototype.Runtime",
-    "rootNamespace": "MinePrototype",
-    "references": ["MineSurvival", "Unity.InputSystem", "UnityEngine.UI"]
+  "name": "MinePrototype.Runtime",
+  "rootNamespace": "MinePrototype",
+  "references": [
+    "MineSurvival",
+    "Unity.InputSystem",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro"
+  ]
 }

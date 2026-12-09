@@ -6,6 +6,18 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/map-1.unity
+    guid: 94434cd257a9612458879cc0ecaac12c
+  - enabled: 1
+    path: Assets/Scenes/map-2.unity
+    guid: fe63bc16b00df2b47bb3840b7327dbbc
+  - enabled: 1
+    path: Assets/Scenes/map-3.unity
+    guid: 97d75f6db0cb2344e95b7073a70ed419
+  - enabled: 1
+    path: Assets/Scenes/gate.unity
+    guid: 7a4143de3478d8f4195f3e1440b324a1
+  - enabled: 1
     path: Assets/Scenes/MinePrototype.unity
     guid: c537862062e43d244bdbc133e6003074
   - enabled: 1

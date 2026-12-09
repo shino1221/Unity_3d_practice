@@ -116,3 +116,17 @@ Input System 1.20.0 등 공통 호환 패키지는 유지했습니다. 6000.6 �
 - 세 씬의 위치·회전·크기와 UI 배치를 비교했고, 실행 스크립트는 통합본과 동일합니다. 엔진 차이에 따른 모든 화면 효과의 픽셀 단위 동일성이나 성능은 비교하지 않았습니다.
 
 확인한 공식 문서: [Layer-based collision detection](https://docs.unity3d.com/6000.3/Documentation/Manual/LayerBasedCollision.html), [Physics settings](https://docs.unity3d.com/6000.3/Documentation/Manual/class-PhysicsManager.html). 레이어 충돌 행렬의 의미를 확인했고, 실제 저장 형식과 수정 결과는 두 프로젝트 파일 및 PlayMode 결과로 검증했습니다.
+
+
+## 낙석 브랜치 통합
+
+`codex/rockfall-feature`의 `5f1a72a`에서 낙석 코드·뾰족 메시·배치 도구를 가져왔습니다.
+
+- `RockfallHazard`: 접근 → 노란 바닥 경고 0.8초 → 초기 속도 7m/s로 낙하 → 실제 충돌 시 최대 스태미나 20 감소. 한 낙석이 중복 피해를 주지 않습니다.
+- `DamageFeedback`: 피격 시 저장된 0.42초 충격음과 0.9초 붉은 가장자리 효과를 재생합니다. UI·텍스처·음원을 게임 시작 시 생성하지 않습니다.
+- `RockfallEncounter.prefab`: 낙석과 바닥 경고의 재사용 프리팹입니다. 각 씬의 `Rockfall Encounters`에서 위치를 바꿀 수 있습니다. 발동 거리·경고 시간·낙하 속도는 낙석 컴포넌트에서 변경합니다. 통합 맵에서는 `Trigger Origin`이 바닥 기준 감지 위치를 유지하고, 낙석 본체는 실제 천장에 맞춥니다. 기준점을 비우면 원본처럼 낙석 본체의 위치를 사용합니다.
+- 배치: `MinePrototype` 3개, `map-1` 3개, `map-2` 1개, `map-3` 2개, `gate` 1개. 시작 위치와 떨어뜨려 배치하고, 통로의 서 있을 공간·낙석 전체 부피의 천장 여유·경고 간격을 확인했습니다.
+- 피격 UI·음원은 `DamageVignette.prefab`, `UI/DamageVignette.png`, `Audio/RockfallImpact.wav`에 저장합니다. `MapGameplay`의 플레이어와 원래 테스트 씬의 플레이어에 같은 피격 컴포넌트를 연결했습니다.
+- 에디터 메뉴 `ABYSS RESCUE/Install Rockfall Encounters`는 원래 `MinePrototype` 씬의 배치를 설치·갱신합니다. 통합 맵은 저장된 낙석 프리팹을 사용합니다.
+
+검증: CharacterController 실제 피격, 회피 시 무피해, 최대치 20 감소와 중복 피해 방지, 경고 중 일시정지, 지형 차폐, 네 통합 맵의 실제 피격 및 피격 UI 연결을 PlayMode 테스트로 검사합니다.

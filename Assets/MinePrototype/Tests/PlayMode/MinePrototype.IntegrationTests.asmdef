@@ -1,5 +1,5 @@
 {
   "name": "MinePrototype.IntegrationTests",
-  "references": ["MinePrototype.Runtime", "MineSurvival", "Unity.InputSystem"],
+  "references": ["MinePrototype.Runtime", "MineSurvival", "Unity.InputSystem", "UnityEngine.UI"],
   "optionalUnityReferences": ["TestAssemblies"]
 }

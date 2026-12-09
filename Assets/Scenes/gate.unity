@@ -993,6 +993,72 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 9109541429598441327, guid: 2e1be17de5bb85442a5ec6377a730e33, type: 3}
   m_PrefabInstance: {fileID: 498100312}
   m_PrefabAsset: {fileID: 0}
+--- !u!1001 &555578986
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 1472800303}
+    m_Modifications:
+    - target: {fileID: 4485538579670985306, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+      propertyPath: m_Name
+      value: Rockfall Encounter 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8077013960828160425, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 3.0266922
+      objectReference: {fileID: 0}
+    - target: {fileID: 8999330116668957864, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 6.308904
+      objectReference: {fileID: 0}
+    - target: {fileID: 8999330116668957864, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0.21728149
+      objectReference: {fileID: 0}
+    - target: {fileID: 8999330116668957864, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: -15.050144
+      objectReference: {fileID: 0}
+    - target: {fileID: 8999330116668957864, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 8999330116668957864, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8999330116668957864, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8999330116668957864, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8999330116668957864, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8999330116668957864, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8999330116668957864, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+--- !u!4 &555578987 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 8999330116668957864, guid: 9b159f2fc69617e49b532a4ce9f43bf5, type: 3}
+  m_PrefabInstance: {fileID: 555578986}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &628606672
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2893,6 +2959,38 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 902202446477307414, guid: 37401ee52195aaf40b737dc960f6135e, type: 3}
   m_PrefabInstance: {fileID: 1459033294}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1472800302
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1472800303}
+  m_Layer: 0
+  m_Name: Rockfall Encounters
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1472800303
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1472800302}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 555578987}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1001 &1496182242
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3779,3 +3877,4 @@ SceneRoots:
   - {fileID: 741943657}
   - {fileID: 949729905}
   - {fileID: 83240335}
+  - {fileID: 1472800303}

@@ -1,5 +1,5 @@
 {
   "name": "MinePrototype.Editor",
-  "references": ["MinePrototype.Runtime", "MineSurvival", "Unity.InputSystem", "Unity.TextMeshPro"],
+  "references": ["MinePrototype.Runtime", "MineSurvival", "Unity.InputSystem", "Unity.TextMeshPro", "UnityEngine.UI"],
   "includePlatforms": ["Editor"]
 }
